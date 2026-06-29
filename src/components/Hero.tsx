@@ -6,7 +6,7 @@ export const Hero = () => (
     {/* IMAGEN DE FONDO REEMPLAZADA POR EL STAND DE FERIA */}
     <div className="absolute inset-0 z-0 opacity-35 filter blur-[1px] scale-105 w-full h-full">
       <img 
-        src="/stand.jpeg" 
+        src="/logojpeg.jpeg" 
         alt="Stand Promocional Oro Dulce" 
         className="w-full h-full object-cover object-center"
       />
